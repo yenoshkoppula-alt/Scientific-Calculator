@@ -14,3 +14,14 @@ function solve() {
 function clearDisplay() {
     document.getElementById("display").value = "";
 }
+
+// Advanced scientific functions
+function square() {
+    let x = Number(document.getElementById("display").value);
+    document.getElementById("display").value = x * x;
+}
+
+function squareRoot() {
+    let x = Number(document.getElementById("display").value);
+    document.getElementById("display").value = Math.sqrt(x);
+}
